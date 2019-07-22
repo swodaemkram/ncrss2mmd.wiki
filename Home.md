@@ -8,7 +8,7 @@ So since C and C++ are the languages I feel most comfortable with I decided to w
 
 So this wiki will be my attempt to document what it takes to install this and get it working.
 
-As of 07-22-2019 it is in very much beta state. It seems to function but I am still in the middle of testing it. 
+As of **07-22-2019** it is in **very much beta state**. It seems to function but I am still in the middle of testing it. 
 
 
 

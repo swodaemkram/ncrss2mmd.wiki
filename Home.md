@@ -35,7 +35,7 @@ for testing leave the third line blank but add a carriage return.
 After these two files are in place and the ncrss2mmd.conf has been setup all we need to do to test is run 'sudo ./ncrss2mmd.conf'
 this should start the daemon so we can test. now point you browser at your NextCloud instance and do any action share a file or unshare a file or what ever. You should get an alert on your mattermost channel that the Web-Hook was setup for. If not look at the /var/log/ncrss2mmd.log and see what went wrong.
 
-After your testing is working you may run ncrss2mmd as a daemon by using the command 'sudo ./ncrss2mmd &'
+After your testing is working you may run ncrss2mmd as a daemon by using the command _sudo ./ncrss2mmd &_
  
  
   

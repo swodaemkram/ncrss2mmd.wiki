@@ -20,12 +20,12 @@ then a word or two to populate a filter for example for me the work is download.
 The last line, line number 4 is a sent from line to add to the message like from NextCloud-Monitoring_System this will be added to the message sent to MatterMost.
 
 **this is a copy of a normal ncrss2mmd.conf file.**
-
+'
 https://test.kyin.net/index.php/apps/activity/rss.php?token=vnGikF4ieN0sZpz7p4u76mK
 http://test.kyin.net:8065/hooks/6c78zsda45yasdmoasdasdasdtzae
 download
 sent_from_your_NextCloud_server_...
-
+'
 
  
   

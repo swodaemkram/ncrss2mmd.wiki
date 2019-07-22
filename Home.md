@@ -10,5 +10,23 @@ So this wiki will be my attempt to document what it takes to install this and ge
 
 As of **07-22-2019** it is in **very much beta state**. It seems to function but I am still in the middle of testing it. 
 
+So the easiest way to install this is and I am assuming that you also will be installing it on your NextCloud server and your NextCloud Server is running some Linux Variant. Would be to copy the binary from the **ncrss2mmd/Debug/ncrss2mmd** this binary is a 64bit AMD build and should run on any system that has an Intel or AMD cpu and running some variant of Linux. You will also need to get the **ncrss2mmd.conf** configuration file and put it in your **/etc** directory. Then edit it to match your requirements. I will explain that in detail next.
+
+The configuration file is a simple text file and the way it is formatted is like so.
+
+The First line is the URL of the NextCloud RSS Feed I will post a screen capture of were to find this
+The Second line is the URL of your MatterMost Web-Hook once again I will post a screen shot of were to find that.
+then a word or two to populate a filter for example for me the work is download. I dont care about other events I just want to be alerted on a download. If this is left blank you will get notification of all activity published in the RSS feed.
+The last line, line number 4 is a sent from line to add to the message like from NextCloud-Monitoring_System this will be added to the message sent to MatterMost.
+
+**this is a copy of a normal ncrss2mmd.conf file.**
+
+`https://test.kyin.net/index.php/apps/activity/rss.php?token=vnGikF4ieN0sZpz7p4u76mK
+http://test.kyin.net:8065/hooks/6c78zsda45yasdmoasdasdasdtzae
+download
+sent_from_your_NextCloud_server_...`
+
+ 
+  
 
 

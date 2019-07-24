@@ -26,7 +26,7 @@ The last line, line number 4 is a sent from line to add to the message like from
 `https://test.kyin.com/index.php/apps/activity/rss.php?token=vnGikF4ieN0sZpz7p4u76mK`
 `http://test.kyin.com:8065/hooks/6c78zsda45yasdmoasdasdasdtzae`<br>
 `download`<br>
-`sent_from_your_NextCloud_server_...`
+`sent from your NextCloud server...`
 
 
 ***

@@ -16,8 +16,8 @@ The configuration file is a simple text file and the way it is formatted is like
 
 The First line is the URL of the NextCloud RSS Feed I will post a screen capture of were to find this
 The Second line is the URL of your MatterMost Web-Hook once again I will post a screen shot of were to find that.
-then a word or two to populate a filter for example for me the word is download. I don't care about other events I just want to be alerted on a download. If this is left blank you will get notification of all activity published in the RSS feed.
-The last line, line number 4 is a sent from line to add to the message like from NextCloud-Monitoring_System this will be added to the message sent to MatterMost.
+then a word or two to populate a filter for example for me the word is download. I don't care about other events I just want to be alerted on a download. If this is none or all you will get notification of all activity published in the RSS feed.
+The last line, line number 4 is a sent from line to add to the message like from NextCloud Monitoring System this will be added to the message sent to MatterMost.
 
 ***
 

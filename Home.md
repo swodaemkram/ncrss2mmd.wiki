@@ -30,6 +30,7 @@ The last line, line number 4 is a sent from line to add to the message like from
 `http://test.kyin.com:8065/hooks/6c78zsda45yasdmoasdasdasdtzae`<br>
 `download`<br>
 `sent from your NextCloud server...`
+`10`
 
 
 ***
@@ -46,7 +47,9 @@ After the daemon has been tested I will add some features like checking for only
 
 
 ***
-  
+ I have added a new line to the ncrss2mmd daemon and now a change in the delay between checks is easy to do.
+***
+also changing the address to any RSS FEED will allow updates to be sent to the MatterMost server  
  
  
   
